@@ -10,25 +10,46 @@
 * Eleven kan oprette og slette en database.
 * Eleven kan oprette Views og begrunde sikkerhedsaspektet.
 ***
-***
-##  Opgaver:
-### 1. **Basic Database:**
-* Opret database bruger
-* CRUD-operationer mod database.
-* CRUD-operationer mod tabeller.
-* Sortering
-* gruppering
-* filtrering
-* aggregering
-* funktioner
-### 2. **Øvelse:**
-* JOIN operationer
-* E/R diagram
-### 3. **Bedømmelsesopgave:**
-* Et overblik i form af en ER diagram, over hvilket data(tabeller og relationer)der skal være for at sådan et system kan implementeres.
-* Oprettelse af en database hvor alle tabeller med nøgle og relationer implementeres.
-*  SQL-prototype(bestående af en eller flere SQL-filer) som ved kørsel i rette rækkefølge, kan opret en database, tabeller samt test indsættelse af opdigtet læge data i systemet.
-* Test køre jeres SQL-prototype i en .NET 7 konsol app. 
-A. Applikation skal tag imod patient info og fremviser en list af læge som kan vælges til patienten. Applikation gemmer herefter disse data i databasen og udskriver til konsollen via en query patient fuldenavn, lægens fuldenavn samt lægens speciale. 
-B. Gem jeres SQL-filimplementeret i punkt 3 i en folder i jeres konsol app så jeres chef kan eksekverefilen for at opret databasen med tilhørende tabeller samt opdigtet læge data ind han tester konsol applikationen.
-***
+1. = 
+"Eleven kan anvende SELECT til at foretage forespørgsler op imod en tabel, herunder sortering, gruppering, filtrering, aggregering, funktioner."
+
+![1 Select ](https://user-images.githubusercontent.com/111857421/235853727-9cbd5bda-161e-4c8a-812b-082b6ae8dabf.png)
+
+2. =
+"Eleven kan anvende INSERT, UPDATE, DELETE til at foretage manipulationer af en tabel."
+
+![2 Delete](https://user-images.githubusercontent.com/111857421/235854366-5caa07a3-1b92-43ac-8085-e321eddc4054.png)
+![2 Insert](https://user-images.githubusercontent.com/111857421/235854369-ee5b5b45-088b-48dc-936f-b97b820fd62f.png)
+![2 Update](https://user-images.githubusercontent.com/111857421/235854372-7547859b-5b2f-4861-b61e-6341762eeab6.png)
+
+3. =
+"Eleven kan oprette, redigere og slette tabeller samt dokumentere vha. E/R-diagram."
+
+![2 Delete](https://user-images.githubusercontent.com/111857421/235854852-b5e2081d-0db0-4d14-af95-ae67591e9b12.png)
+![3 Create](https://user-images.githubusercontent.com/111857421/235854853-da78c710-cfb5-4f5b-8fc5-c253477dcef9.png)
+
+4. =
+"Eleven kan anvende relationstyperne 1:mange, mange: mange og 1:1 med tilhørende nøgler."
+
+![4 Keys](https://user-images.githubusercontent.com/111857421/235855200-d85f5bce-875f-401b-a487-be3b31e90345.png)
+
+5. =
+"Eleven kan implementere konsistenskrav, referenceintegritet, relationer og forskellige constraints."
+
+![5](https://user-images.githubusercontent.com/111857421/235855775-08070b9a-6f76-4032-b280-16f19e8ca848.png)
+
+6. = 
+"Eleven kan anvende JOIN og SUBQUERIES til at foretage forespørgsler fra flere tabeller."
+
+![6 Join](https://user-images.githubusercontent.com/111857421/235856003-c79df508-b0b6-42c1-9406-323dfc196233.png)
+
+7. =
+"Eleven kan oprette og slette en database."
+
+![3 Create](https://user-images.githubusercontent.com/111857421/235856125-6bdd1dfd-4d21-4882-b6df-72127acd1d50.png)
+![2 Delete](https://user-images.githubusercontent.com/111857421/235856123-f58be197-8d44-424d-a019-2db5738f19b3.png)
+
+8. = 
+"Eleven kan oprette Views og begrunde sikkerhedsaspektet."
+
+![8 View](https://user-images.githubusercontent.com/111857421/235856285-9039e854-1e4b-4b7e-8d61-a13db12627b0.png)
